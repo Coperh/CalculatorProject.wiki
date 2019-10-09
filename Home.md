@@ -10,6 +10,10 @@ The goal of this project is to create a calculator using the coding language of 
 TODO: Systems Description  
 TODO: Link(s) one for each component?  
 
+Requirements:
+* Read an input file 
+* Provide an output
+
 The system will consist of four components: a tokenizer, infix to postfix converter, code generator, and a virtual machine or interpreter.
 
 * Tokenizer: This will allow the calculator to determine what and how many tokens are present. It will also allow for the tokens to be distinguished.
