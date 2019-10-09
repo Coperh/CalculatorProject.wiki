@@ -4,7 +4,7 @@
 TODO: description, data flow, architecture 
 TODO: link 
 
-The goal of this project is to create a calculator using the coding language of C. This project will allow the user to solve simple mathematical problems by inputting the equation they want into an input file. The calculator will then take the file with the equation and go through the process of tokenizing, converting infix to postfix, generating the code, and being interpreted by a virtual machine. 
+The goal of this project is to create a calculator using the coding language of C. This project will allow the user to solve simple mathematical problems by inputting the equation they want into an input file. The calculator will then take the file with the equation and go through the process of tokenizing, converting infix to postfix, generating the code, and have the code interpreted by a virtual machine. 
 
 ## System Requirements
 TODO: Systems Description  
