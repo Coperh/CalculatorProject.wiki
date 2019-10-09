@@ -13,6 +13,10 @@ TODO: Link(s) one for each component?
 Requirements:
 * Read an input file 
 * Provide an output
+* Detect Integers and Floating Point Numbers
+* Error Detection:
+  * Invalid Characters (Letters, symbols)
+  * Incorrect Number format (Two decimal points)
 
 The system will consist of four components: a tokenizer, infix to postfix converter, code generator, and a virtual machine or interpreter.
 
