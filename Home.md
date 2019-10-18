@@ -1,8 +1,8 @@
 # Calculator Project Documentation
 
-| Revision | Date             | 
-| :------: |:---------------: |
-| 0        | Initial Version  |
+| Revision | Date       | Details         |
+| :------: |:---------: | :-------------- |
+| 0        | 2018-10-11 | Initial Version |
 
 
 
