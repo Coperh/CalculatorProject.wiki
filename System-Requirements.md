@@ -1,28 +1,33 @@
 # System Requirements
 
-## General Requirements
-* Read an input file
-* Provide an output
-* Handle blank or no input
-* Handle errors and exceptions
+## A General Requirements
+1. Read an input file
+2. Provide an output
+3. Handle blank or no input
+4.Handle errors and exceptions
+5.Adhere to the predefined interfaces
 
-## Tokenizer Requirements
-* Find the start and end of a string of numbers
-* Detect decimal place as part of number
-* Detect if number is integer or float
-* Infix-to-Postfix Requirements
-* Verify if expression is valid
-* Correct order of operations
-* Handle parentheses
+## B Tokenizer Requirements
+1. Find the start and end of a string of numbers
+2. Detect valid and invalid characters
+3. Detect decimal place as part of number
+4. Detect if number is integer or float
 
-## Code Generator Requirements
-* Identify Operators
-* Generate Integer or floating point load instruction 
+## C Infix-to-Postfix Requirements
+1. Produce correct order of operations
+2. Handle parentheses
 
-## Virtual Machine Requirements
-* Detect invalid instruction
-* Detect impossible instructions e.g dividing by zero
-* Operations with both integers and float point numbers
-* Handle Missing instructions or numbers
-* Detect empty stack or stack with more than one element on output
+
+## D Code Generator Requirements
+1. Identify Operators
+2. Generate Integer or floating point load instruction 
+
+
+## E Virtual Machine Requirements
+1. Detect invalid instruction
+2. Detect impossible instructions e.g dividing by zero
+3. Operations with both integers and float point numbers
+4. Handle Missing instructions or numbers
+5. Detect empty stack or stack with more than one element on output
+
 
